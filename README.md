@@ -16,7 +16,6 @@ Pour essayer la connexion locale, définir `DEMO_MODE=true` dans `.env` avant le
 Python 3.12. Dans `backend/`, installer `requirements.txt`. Dans `ai-service/` et `healthai_etl/`, installer `requirements-dev.txt`. Lancer `python -m pytest -q` dans chacun des trois dossiers.
 Node.js 22. Dans `frontend/`, lancer `npm ci`, `npm test` et `npm run build`.
 
-Sur la pile Docker testée, l’API accepte la connexion fictive, puis la récupération du profil renvoie HTTP 500. Le parcours complet a été vérifié avec SQLite.
 Les imports ETL nécessitent des jeux de données fournis séparément. L’analyse réelle des photos dépend d’un fournisseur de vision configuré. Les estimations et suggestions servent au suivi du bien-être dans un cadre pédagogique.
 
 ## Équipe

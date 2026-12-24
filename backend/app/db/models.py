@@ -222,7 +222,7 @@ class CoachPostureSession(Base):
     __tablename__ = "coach_posture_session"
 
     coach_posture_id: Mapped[int] = mapped_column(MYSQL_ID_TYPE, primary_key=True, autoincrement=True)
-    utilisateur_id: Mapped[int] = mapped_column(MYSQL_ID_TYPE, ForeignKey("utilisateur.utilisateur_id"), nullable=False, index=True)
+    utilisateur_id: Mapped[int] = mapped_column(ForeignKey("utilisateur.utilisateur_id"), nullable=False, index=True)
     exercice_code: Mapped[str] = mapped_column(String(80), nullable=False)
     exercice_nom: Mapped[str] = mapped_column(String(120), nullable=False)
     type_exercice: Mapped[str] = mapped_column(String(20), nullable=False)

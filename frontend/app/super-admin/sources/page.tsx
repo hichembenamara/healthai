@@ -1,5 +1,0 @@
-import { SuperAdminSourcesPage } from "@/src/features/super-admin/super-admin-pages";
-
-export default function Page() {
-  return <SuperAdminSourcesPage />;
-}

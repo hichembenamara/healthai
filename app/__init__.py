@@ -1,1 +1,0 @@
-"""HealthAI Coach Backend API."""
